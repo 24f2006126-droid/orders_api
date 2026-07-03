@@ -82,7 +82,9 @@ def list_orders(limit: int = 10, cursor: Optional[str] = None):
         "next_cursor": next_cursor,
     }
 
-
+@app.get("/")
+def root():
+    return {"status": "running"}
 # -----------------------------
 # Rate limiting
 # -----------------------------
